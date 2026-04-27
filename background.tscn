@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://d4buphpubxble"]
+
+[ext_resource type="Texture2D" uid="uid://d3cwjnr847ukb" path="res://textures/background.png" id="1_xehqc"]
+[ext_resource type="PackedScene" uid="uid://bqy7qvswfgdoy" path="res://object.tscn" id="2_splo0"]
+[ext_resource type="PackedScene" uid="uid://l223k0nuf2s5" path="res://player.tscn" id="3_eq6nc"]
+
+[node name="Node2D" type="Node2D" unique_id=1597715567]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=442142019]
+position = Vector2(448, 248)
+texture = ExtResource("1_xehqc")
+
+[node name="object" parent="Sprite2D" unique_id=2141464258 instance=ExtResource("2_splo0")]
+position = Vector2(-278, -193)
+
+[node name="object2" parent="Sprite2D" unique_id=819234159 instance=ExtResource("2_splo0")]
+position = Vector2(-395, -137)
+
+[node name="player" parent="." unique_id=197744020 instance=ExtResource("3_eq6nc")]
+position = Vector2(292, 157)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1254718166]
